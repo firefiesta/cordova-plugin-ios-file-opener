@@ -1,0 +1,17 @@
+{
+  "name": "cordova-plugin-ios-file-opener",
+  "version": "1.0.0",
+  "description": "Cordova plugin to access iOS security-scoped files.",
+  "main": "www/IOSFileOpener.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/firefiesta/cordova-plugin-ios-file-opener"
+  },
+  "keywords": ["ecosystem:cordova", "cordova-ios", "security-scoped"],
+  "author": "Jose Juan Sáez López",
+  "license": "MIT",
+  "cordova": {
+    "id": "cordova-plugin-ios-file-opener",
+    "platforms": ["ios"]
+  }
+}
